@@ -6,8 +6,8 @@ Abhay Sharma
 March 9th, 2019
 
 **John Alexander:**	040904351 
-**Simran Virdee: **	040926373
-**Daniel Lagos: **	0400920593	
+**Simran Virdee:**	040926373
+**Daniel Lagos:**	0400920593	
 **Ndatinya Herve:**	040912770
 
 **Project Title:** Web Production Final
